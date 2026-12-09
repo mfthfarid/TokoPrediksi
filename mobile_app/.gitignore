@@ -35,6 +35,7 @@ local.properties
 !debug.keystore
 .kotlin/
 google-services.json
+*.keystore
 
 # node.js
 #
